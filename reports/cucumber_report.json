@@ -1,0 +1,145 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "harmony-ui-login;login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2206973199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the Harmony login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5884659400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with valid credentials",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9637754000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should land on Harmony home page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1851801199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 715803899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "harmony-ui-login;login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3423107500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I open the Harmony login page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6248990200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I login with valid credentials",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8522682199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should land on Harmony home page",
+            "match": {
+              "location": "features\\step-definitions\\login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1684780400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 718056700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "harmony-ui-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Harmony UI Login",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]

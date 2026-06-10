@@ -1,0 +1,5 @@
+{
+    "playwrightBdd.featureFolder": "features",
+    "playwrightBdd.configPath": "src/pages/LoginPage.ts",
+    "playwrightBdd.stepsFolder": "src/support"
+}
