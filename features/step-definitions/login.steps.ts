@@ -71,5 +71,5 @@ await this.newPage.getByRole('button', { name: 'Add New' }).click();
 await expect(
   this.newPage.getByRole('heading', { name: 'Demographics', exact: true })
 ).toBeVisible();
-
+await this.newPage.waitForTimeout(500);
 });
